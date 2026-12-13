@@ -13,6 +13,7 @@ class Freelancer:
 event_app = Project("izLit Events")
 house_hunting = Project("CribHunt")
 
+
 andrew = Freelancer("Andre Carvalli", "FrontEnd Engineer")
 maya = Freelancer("Maya Jenkins", "Backend Eng..")
 
@@ -26,3 +27,7 @@ print(f"Andrew ({andrew.role}) Is in these projects")
 for index, project in enumerate(andrew.projects):
     print(f"{index+1}. {project.name}")
 
+# Checking for freelancers in a project
+print(f"In events app there are : {len(event_app.freelancers)} freelancers, namely: ")
+for index, freelancer in enumerate(event_app.freelancers):
+    print(f"{index+1}. {freelancer.name}")
