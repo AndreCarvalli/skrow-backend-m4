@@ -19,7 +19,7 @@ class Project:
 
 escrow = Project("Escrow")
 m1 = Milestone("UX Design")
-m2 = Milestone("UX Design")
+m2 = Milestone("UI Prototyping")
 
 escrow.add_milestone(m1)
 escrow.add_milestone(m2)

@@ -1,7 +1,9 @@
 from  Project import Project
-class Freelancer:
+from User import User
+
+class Freelancer(User):
     def __init__(self, name, role):
-        self.name = name
+        super().__init__(name)
         self.role = role
         self.projects = []
 
@@ -31,3 +33,6 @@ for index, project in enumerate(andrew.projects):
 print(f"In events app there are : {len(event_app.freelancers)} freelancers, namely: ")
 for index, freelancer in enumerate(event_app.freelancers):
     print(f"{index+1}. {freelancer.name}")
+
+
+print(andrew.name)
