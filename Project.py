@@ -17,13 +17,13 @@ class Project:
         milestone.project = self
 
 
-escrow = Project("Escrow")
-m1 = Milestone("UX Design")
-m2 = Milestone("UI Prototyping")
+# escrow = Project("Escrow")
+# m1 = Milestone("UX Design")
+# m2 = Milestone("UI Prototyping")
 
-escrow.add_milestone(m1)
-escrow.add_milestone(m2)
+# escrow.add_milestone(m1)
+# escrow.add_milestone(m2)
 
-escrow.milestones()
+# escrow.milestones()
 
    
