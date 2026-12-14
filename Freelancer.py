@@ -1,6 +1,7 @@
 import argparse
 from  Project import Project
 from User import User
+from storage import save
 
 class Freelancer(User):
     def __init__(self, name, role):
@@ -15,19 +16,21 @@ class Freelancer(User):
 
 # CLI COMMAND TO ADD TO PROJECT
 def add_freelancer_to_project(args):
-    freelancer = Freelancer(args.name, args.role)
+
+    #Fetch the saved freelancers from imported save function
+    freelancers = save(args.name, args.role, args.project)
+
     project = Project(args.project)
-    freelancer.add_to_project(project) 
+    for item in freelancers:
+        freelancer = Freelancer(item["name"],item["role"])
+        freelancer.add_to_project(project) 
 
-    # print(f"{freelancer.name} has been assigned to {project.name}")
-    # print(f"Freelancer role: {freelancer.role}\n")
-
-    for freelancers in project.freelancers:
-        print(f"{project.name} has been assigned : {freelancers.name}")
+    for freelancer in project.freelancers:
+        print(f"{freelancer.name}-{freelancer.role} has been assigned to: {project.name}")
 
 
 parser = argparse.ArgumentParser()
-subparsers = parser.add_subparsers()
+subparsers = parser.add_subparsers(required=True)
 
 freelancer_parser = subparsers.add_parser("add_role", help="Add freelancer to project")
 freelancer_parser.add_argument("name")

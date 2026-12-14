@@ -1,0 +1,18 @@
+{
+    "event_app": [
+        {
+            "name": "John Andrew",
+            "role": "Developer"
+        },
+        {
+            "name": "Beatrice Jane",
+            "role": "Developer"
+        }
+    ],
+    "CribHunt": [
+        {
+            "name": "Beatrice Jane",
+            "role": "Developer"
+        }
+    ]
+}
