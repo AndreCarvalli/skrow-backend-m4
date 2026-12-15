@@ -25,6 +25,7 @@ def add_freelancer_to_project(args):
         freelancer = Freelancer(item["name"],item["role"])
         freelancer.add_to_project(project) 
 
+    # This does not read data from the saveddatajson
     for freelancer in project.freelancers:
         print(f"{freelancer.name}-{freelancer.role} has been assigned to: {project.name}")
 

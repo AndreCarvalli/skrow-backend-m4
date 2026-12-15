@@ -1,15 +1,5 @@
 {
-    "event_app": [
-        {
-            "name": "John Andrew",
-            "role": "Developer"
-        },
-        {
-            "name": "Beatrice Jane",
-            "role": "Developer"
-        }
-    ],
-    "CribHunt": [
+    "SoyToy": [
         {
             "name": "Beatrice Jane",
             "role": "Developer"
