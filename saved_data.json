@@ -1,8 +1,29 @@
 {
-    "SoyToy": [
+    "freelancers": [
         {
-            "name": "Beatrice Jane",
-            "role": "Developer"
+            "name": "Andre",
+            "role": "UX Designer"
+        },
+        {
+            "name": "Shirley",
+            "role": "FrontEnd Developer"
         }
-    ]
+    ],
+    "projects": {
+        "Cribhunt": {
+            "freelancers": [
+                "Andre",
+                "Shirley"
+            ],
+            "milestones": [
+                "UX Design "
+            ]
+        },
+        "Events App": {
+            "freelancers": [
+                "Andre"
+            ],
+            "milestones": []
+        }
+    }
 }

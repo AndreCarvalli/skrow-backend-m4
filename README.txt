@@ -8,4 +8,6 @@ One project has many milestones and many milestones belong to a single project
 #Many to Many relationship
 For this project many Projects have many freelancer and many freelancers can belong to many projects.
 
-    
+#Inheritance 
+There exists a User class in the project which is the parent for the Freelancer and Client classes. Freelancer 
+class inherits from User class
